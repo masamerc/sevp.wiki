@@ -1,1 +1,3 @@
-Welcome to the sevp wiki!
+# Usage
+
+# Configuration
